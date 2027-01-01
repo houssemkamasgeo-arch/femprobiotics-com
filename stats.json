@@ -1,7 +1,7 @@
 {
-  "visits": 0,
-  "recovered": 0,
+  "visits": 3,
+  "recovered": 1,
   "month": "2027-01",
-  "generatedAt": "2027-01-01T16:39:12.370Z",
+  "generatedAt": "2027-01-01T22:40:40.159Z",
   "source": "ga4"
 }
